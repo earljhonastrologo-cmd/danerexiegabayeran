@@ -1,0 +1,140 @@
+body{
+  background-color: rgb(106, 165, 190);
+  border-radius: 25px;
+  padding: 10px;
+  box-shadow: rgb(26, 43, 73);
+  border: 5px solid currentcolor;  
+  box-sizing: border-box;
+}       
+
+
+h1{
+  text-align: center; 
+  color: rgb(26, 43, 73);
+  float: above;
+  float: center;
+
+  width: 30%;
+  background: #ccc;
+  padding: 20px;
+  border-radius: 10px;
+  border-style: solid;
+  border-color: rgb(26, 43, 73);
+
+
+  
+}
+h1:hover{
+  transform: scale(2.05);
+  transition:1s ease-in-out;
+
+}
+
+
+p{
+  
+  text-align: center;
+  color:rgb(26, 43, 73) ;
+  box-shadow: 1px 1px 5px 3px rgb(37, 96, 191);
+  margin-left: 600px;
+  margin-right: 600px;  
+
+}
+p:hover{
+  transform: scale(1.7);
+  transition:1s ease-in-out;
+  color: rgb(23, 7, 130);
+
+}
+
+span{
+  color:rgb(26, 43, 73) ;
+  text-align: left;
+}
+
+ img{
+  
+  align-items: flex-end;
+  display: block;        
+  margin: auto;       
+  inline-size: 117px; 
+  border-radius: 10px;
+  border-style: solid;
+  border-color: rgb(26, 43, 73);
+}
+
+.img2{
+  margin: 10px;
+  border-radius: 120px;
+}
+
+img:hover {
+    transform: scale(2.05);
+    transition:1s ease-in-out;
+}
+
+h2{
+  text-align: center; 
+  color: rgb(26, 43, 73);
+  box-shadow: 1px 1px 5px 3px rgb(37, 96, 191);
+  margin-left: 600px;
+  margin-right: 600px;
+  background-color: #ccc;
+  
+
+}
+h2:hover{
+  transform: scale(2.05);
+  transition:1s ease-in-out;
+  color: blue;
+
+}
+.content{
+  box-shadow: 1px 1px 5px 3px rgb(37, 96, 191);
+  margin-right: 1000px;
+   background: #ccc;
+   
+  
+  
+   
+}
+h3{
+
+  text-align: center; 
+  color: rgb(26, 43, 73);
+  float: above;
+  float: center;
+  width: 90%;
+  background: #ccc;
+  padding: 20px;
+  border-radius: 020px;
+  border-style: solid;
+  border-color: rgb(26, 43, 73);
+
+}
+h3:hover{
+  transform: scale(2.05);
+  transition:1s ease-in-out;
+
+}
+.contact{
+
+  box-shadow: 1px 1px 5px 3px rgb(37, 96, 191);
+  margin-right: 1000px;
+  background: #ccc;
+  
+}
+h4{
+  text-align: center;
+  color: rgb(26, 43, 73);
+  float: above;
+  float: center;
+  width: 90%;
+  background: #ccc;
+  padding: 20px;
+  border-radius: 020px;
+  border-style: solid;
+  border-color: rgb(26, 43, 73);
+  
+}
+ 
